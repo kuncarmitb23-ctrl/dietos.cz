@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Šumperk Dietos — tým amerického fotbalu. Novinky, zápasy, klub a fotogalerie." />
+  <title>Šumperk Dietos · American Football</title>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <!-- Grain overlay for texture -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ================= STICKY NAVIGATION ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Šumperk Dietos">
+        <span class="brand__mark" aria-hidden="true">
+          <img src="/logo.png" alt="Dietos logo" />
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">DIETOS</span>
+          <span class="brand__sub">Šumperk · Est. 2006</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#news" data-nav>Novinky</a>
+        <a href="#schedule" data-nav>Sezóna</a>
+        <a href="#club" data-nav>Klub</a>
+        <a href="#gallery" data-nav>Galerie</a>
+        <a href="#contact" data-nav>Kontakt</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary nav__cta">
+        <span>Staň se hráčem</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M5 12h14M13 5l7 7-7 7"/>
+        </svg>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__drawer" id="navDrawer" aria-hidden="true">
+      <a href="#news" data-nav>Novinky</a>
+      <a href="#schedule" data-nav>Sezóna</a>
+      <a href="#club" data-nav>Klub</a>
+      <a href="#gallery" data-nav>Galerie</a>
+      <a href="#contact" data-nav>Kontakt</a>
+      <a href="#contact" class="btn btn--primary">Staň se hráčem →</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Intro">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__gradient"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__stripe hero__stripe--1"></div>
+        <div class="hero__stripe hero__stripe--2"></div>
+      </div>
+
+      <div class="hero__container">
+        <div class="hero__meta">
+          <span class="tag">
+            <span class="tag__dot"></span>
+            Sezóna 2026 · 3. liga Východ
+          </span>
+        </div>
+
+        <h1 class="hero__title">
+          <span class="hero__line hero__line--1">SÍLA.</span>
+          <span class="hero__line hero__line--2">RYCHLOST.</span>
+          <span class="hero__line hero__line--3"><span class="hero__accent">DIETOS.</span></span>
+        </h1>
+
+        <p class="hero__lede">
+          Americký fotbal v srdci Jeseníků. Od roku 2006 budujeme tým, který
+          hraje tvrdě, poctivě a naplno — každý víkend, každý yard, každý down.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#schedule" class="btn btn--primary btn--lg">
+            <span>Rozpis sezóny</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#news" class="btn btn--ghost btn--lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+            <span>Poslední zápas</span>
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <div class="stat__num">20</div>
+            <div class="stat__label">let na hřišti</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">18</div>
+            <div class="stat__label">hráčů v kádru</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">3<span class="stat__suffix">.</span></div>
+            <div class="stat__label">liga</div>
+          </div>
+          <div class="stat stat--accent">
+            <div class="stat__num">#GO<span>DIETOS</span></div>
+            <div class="stat__label">táhneme za jeden provaz</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating next-game card -->
+      <aside class="next-game" id="nextGame" aria-label="Další zápas">
+        <div class="next-game__label">
+          <span class="pulse"></span>
+          Další zápas
+        </div>
+        <div class="next-game__teams">
+          <div class="next-game__team">
+            <div class="next-game__abbr">DIE</div>
+            <div class="next-game__name">Dietos</div>
+          </div>
+          <div class="next-game__vs">
+            <span>VS</span>
+            <div class="next-game__date">3.5</div>
+          </div>
+          <div class="next-game__team">
+            <div class="next-game__abbr">Hra</div>
+            <div class="next-game__name">Hradec Králové Dragons</div>
+          </div>
+        </div>
+        <div class="next-game__info">
+          <span>Tyršův stadion</span>
+          <span>·</span>
+          <span>15:00</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ================= MARQUEE TICKER ================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>★ SEZÓNA 2026</span>
+        <span>DOMÁCÍ STADION TYRŠŮV</span>
+        <span>★ #GODIETOS</span>
+        <span>3. LIGA</span>
+        <span>★ TRÉNINKY PÁ &amp; NE</span>
+        <span>ŠUMPERK AMERICAN FOOTBALL</span>
+        <span>★ SEZÓNA 2026</span>
+        <span>DOMÁCÍ STADION TYRŠŮV</span>
+        <span>★ #GODIETOS</span>
+        <span>3. LIGA</span>
+        <span>★ TRÉNINKY PÁ &amp; NE</span>
+        <span>ŠUMPERK AMERICAN FOOTBALL</span>
+      </div>
+    </div>
+
+    <!-- ================= NEWS ================= -->
+    <section class="section" id="news">
+      <header class="section__head">
+        <div class="section__eyebrow">
+          <span class="section__num">01</span>
+          <span class="section__kicker">NEWSROOM</span>
+        </div>
+        <a href="#" class="section__link">
+          Archiv
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </a>
+        <h2 class="section__title">
+          Novinky<br/>
+          <span class="section__title--muted">z týmu &amp; ligy</span>
+        </h2>
+      </header>
+
+      <!-- Dynamically populated by TypeScript -->
+      <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- ================= SCHEDULE ================= -->
+    <section class="section section--dark" id="schedule">
+      <div class="section__inner">
+        <header class="section__head">
+          <div class="section__eyebrow">
+            <span class="section__num">02</span>
+            <span class="section__kicker">ROZPIS</span>
+          </div>
+          <a href="#" class="section__link">
+            Kompletní tabulka
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </a>
+          <h2 class="section__title">
+            Sezóna<br/>
+            <span class="section__title--muted">2026</span>
+          </h2>
+        </header>
+
+        <div class="schedule" id="scheduleList"></div>
+      </div>
+    </section>
+
+    <!-- ================= CLUB ================= -->
+    <section class="section" id="club">
+      <div class="club">
+        <div class="club__content">
+          <div class="section__eyebrow">
+            <span class="section__num">03</span>
+            <span class="section__kicker">KLUB</span>
+          </div>
+          <h2 class="section__title club__title">
+            Tvrdá práce<br/>
+            <span class="section__title--muted">je naše tradice.</span>
+          </h2>
+          <p class="club__text">
+            Klubová historie
+
+2006 - první nesmělé začátky byly provázeny nestandardním režimem hry a seznamováním se s pravidly. Jednalo se o jakousi mutaci amerického fotbalu s prvky flag fotbalu. Jak to celé vypadalo se lze podívat kliknutím na tento odkaz.
+
+2007 až 2009 - do povinné výbavy hráčů začaly pronikat ramenní chrániče a klub dokonce dokázal odehrát i svůj první neoficiální zápas v Mostě jednoznačnou výhrou 74:0. V roce 2008 se již začalo s nákupem výstrojí a do konce roku 2009 klub odehrál dohromady tři turnaje, přičemž ten nejúspěšnější byl hned ten první v Trutnově, kde jsme brali výhru! Více o této akci si lze přečíst kliknutím na odkaz. 
+
+2010 - šumperská sportovní veřejnost začíná naplno vnímat klub amerického fotbalu s názvem DIETOS. Díky zvýšenému zájmu podpořeného úspěchy na předchozích turnajích se začíná rozrůstat členská základna a můžeme se přihlásit do nově vzniknuvší soutěže sedmičkového fotbalu. Ještě předtím jsme se stali právoplatnými členy České asociace amerického fotbalu a vstoupili do Tělovýchovné jednoty Šumperk. V sezóně jsme nečekaně dostali možnost hrát finále, když náš soupeř Havířov nasadil nedovoleně jednoho z hráčů a my se tak postavili lídrovi ligy Pardubicím Stallions. Ti prokázali zkušenost a přehled, když jsme prohráli vysoko 6:61. I tak se ale doposud jedná o největší úspěch klubu.
+
+2011 - sezóna v níž nebylo daleko k další finálové účasti, ale bohužel jsme nezvládli klíčová utkání a museli se spokojit s bilancí 2 výher a 4 proher. 
+
+2012 - ročník jako na houpačce, kdy namísto očekávaného útoku na stupínek nejvyšší čelil klub krizi díky odlivu podstatné části hráčů. Nakonec se hrstka nejvěrnějších rozhodla, že by byla velká škoda, aby Šumperk zmizel z fotbalové mapy a klub po dohodě s Českou asociací odehrál sedmičkovou ligu v rámci řízených přátelských utkání, což znamenalo, že naše výsledky se nezapočítávaly do konečné tabulky. Odehrána byla polovina z původně plánovaných utkání – zbytek musel být zrušen, ať již pro nedostatek hráčů schopných k nastoupení či finanční situaci. Navzdory tomu přišly i radostné chvíle, když jsme dokázali dvakrát porazit nováčka soutěže Ústí nad Labem Blades a v jednom zápase jsme na domácí půdě podlehli Znojmu Knights 0:12.
+
+2013 - přelomová sezóna nejen pro klub, ale také pro celou sedmičkovou soutěž, které se tento rok zúčastnilo rekordních 15 týmů napříč celou ČR. Po odehrání základní části skupiny Východ jsme skončili na 2.místě a v play-off jsme tak dostali výhodu domácího hřiště, kdy před nejvyšší návštěvou 160 diváků jsme porazili obhájce titulu a našeho tradičního rivala České Budějovice Hellboys! Ovšem v semifinále se nám postavil do cesty budoucí vítěz Pilsen Patriots a tým Šumperka zdecimován zraněními podlehl jednozačně 0:56. V konečném zúčtování jsme tak obsadili 4.místo.
+
+2014 až 2015 - v těchto dvou ročnících Dietos výrazněji nezářili a jejich bilance byla 2-4 resp. 3-3. 
+
+2016 - Šumperk končí mimo postupové pozice do finále a na třetím místě s bilancí 3-3 si připisuje i nelichotivou statistiku, kdy ani v jednom zápase na Tyršově stadinou nedokázal před domácím publikem zvítězit. 
+          </p>
+          <ul class="club__list">
+            <li><strong>12 sezón</strong> amerického fotbalu v Šumperku</li>
+            <li><strong>Otevřené tréninky</strong> každé pátek a nědele</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--lg">
+            <span>Přidej se k týmu</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <aside class="club__visual" aria-hidden="true">
+          <div class="jersey">
+            <div class="jersey__collar"></div>
+            <div class="jersey__body">
+              <div class="jersey__number">67</div>
+              <div class="jersey__name">DIETOS</div>
+            </div>
+            <div class="jersey__stripe"></div>
+            <div class="jersey__sleeve jersey__sleeve--l"></div>
+            <div class="jersey__sleeve jersey__sleeve--r"></div>
+          </div>
+          <div class="club__badges">
+            <div class="badge-pill">EST · 2006</div>
+            <div class="badge-pill badge-pill--red">3. LIGA</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section section--tight" id="gallery">
+      <header class="section__head">
+        <div class="section__eyebrow">
+          <span class="section__num">04</span>
+          <span class="section__kicker">VIZUÁL</span>
+        </div>
+        <a href="#" class="section__link">
+          Celá galerie
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </a>
+        <h2 class="section__title">
+          Zápasové<br/>
+          <span class="section__title--muted">momenty</span>
+        </h2>
+      </header>
+
+      <div class="gallery" id="galleryGrid"></div>
+    </section>
+
+    <!-- ================= CONTACT / CTA ================= -->
+    <section class="cta" id="contact">
+      <div class="cta__bg" aria-hidden="true"></div>
+      <div class="cta__content">
+        <div class="section__eyebrow section__eyebrow--light">
+          <span class="section__num">05</span>
+          <span class="section__kicker">KONTAKT</span>
+        </div>
+        <h2 class="cta__title">
+          Připoj se<br/>
+          na hřišti.
+        </h2>
+        <p class="cta__text">
+          Nezáleží jestli jsi hrál nebo ne. Přijď na trénink, seznam se
+          s týmem a zkus si, jaké to je stát v mezi tvrdými chlapy.
+        </p>
+        <div class="cta__actions">
+          <a href="mailto:info@dietos.cz" class="btn btn--primary btn--lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-10 5L2 7"/>
+            </svg>
+            <span>info@dietos.cz</span>
+          </a>
+          <a href="tel:+420000000000" class="btn btn--ghost btn--ghost-light btn--lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>+420 000 000 000</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">DIETOS</div>
+        <p>Tým amerického fotbalu Šumperk<br/>Tyršův stadion, Šumperk 787 01</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <h4>Navigace</h4>
+        <a href="#news">Novinky</a>
+        <a href="#schedule">Sezóna</a>
+        <a href="#club">Klub</a>
+        <a href="#gallery">Galerie</a>
+      </nav>
+      <nav class="footer__nav" aria-label="Social">
+        <h4>Sleduj nás</h4>
+        <a href="https://www.facebook.com/sumperkdietos" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://www.instagram.com/sumperkdietos/" target="_blank" rel="noopener">Instagram ↗</a>
+      </nav>
+      <div class="footer__tag">
+        <div class="badge-pill">© 2026 DIETOS</div>
+        <p>Vytvořeno s láskou k týmu.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TypeScript entry -->
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
